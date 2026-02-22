@@ -1,0 +1,14 @@
+{
+  "count": 1,
+  "generatedAtUtc": "20260216T065054Z",
+  "results": [
+    {
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "name": "minkowski_t10_x10",
+      "nodeCount": 121,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    }
+  ]
+}

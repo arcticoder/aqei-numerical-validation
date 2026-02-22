@@ -1,0 +1,23 @@
+{
+	"N":2,
+	"M":6,
+	"grid":32,
+	"domain":2.0,
+	"sigma":0.8,
+	"seed":42,
+	"eps":1.0e-4,
+	"aMax":1.0,
+	"numRays":4,
+	"best":{
+		"rayIndex":2,
+		"rayName":"t=-x",
+		"score":8.231795252046097e3,
+		"a":[
+			-1.0,
+			0.10389426879709074
+		],
+		"activeConstraints":[
+			4
+		]
+	}
+}

@@ -1,0 +1,426 @@
+{
+  "baseline": {
+    "edgeCount": 310,
+    "hasDirectedCycle": false,
+    "name": "minkowski_t10_x10",
+    "nodeCount": 121,
+    "weakComponentCount": 1,
+    "z1Dim": 190
+  },
+  "generatedAtUtc": "20260216T065100Z",
+  "name": "minkowski_t10_x10",
+  "params": {
+    "epsilon": 0.05,
+    "seed": 42,
+    "threshold": 0.5,
+    "trials": 50,
+    "window": 9
+  },
+  "summary": {
+    "fractionUnchanged": 1.0,
+    "maxAbsDeltaZ1": 0,
+    "meanAbsDeltaZ1": 0.0
+  },
+  "trialsData": [
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 0,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 1,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 2,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 3,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 4,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 5,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 6,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 7,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 8,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 9,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 10,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 11,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 12,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 13,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 14,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 15,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 16,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 17,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 18,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 19,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 20,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 21,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 22,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 23,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 24,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 25,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 26,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 27,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 28,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 29,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 30,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 31,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 32,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 33,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 34,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 35,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 36,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 37,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 38,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 39,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 40,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 41,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 42,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 43,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 44,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 45,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 46,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 47,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 48,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    },
+    {
+      "deltaZ1": 0,
+      "edgeCount": 310,
+      "hasDirectedCycle": false,
+      "trial": 49,
+      "weakComponentCount": 1,
+      "z1Dim": 190
+    }
+  ]
+}
