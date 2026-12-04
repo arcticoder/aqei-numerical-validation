@@ -52,9 +52,9 @@ The Mathematica search in this repo outputs JSON candidates that feed into the L
 
 ## Key results
 
-- **H₁ invariance**: 100% stability over 100 trials (50 mild ε=0.05 + 50 strong ε=0.3)
+- **H₁ invariance (sampled)**: H₁ was unchanged in all 100 sampled perturbations (50 with ε=0.05 and 50 with ε=0.3). This is a finite sample, not a proof.
 - **Baseline**: Minkowski 10×10 grid, 121 nodes, 310 edges, dim Z₁ = 190
-- **No CTCs found** in any baseline Minkowski runs
+- **No CTCs found** in the baseline Minkowski runs that were tested
 - **AQEI constraint candidates**: 20+ top candidates from Mathematica search feeding into Lean formalization
 
 ## Quick start
@@ -135,11 +135,11 @@ The discrete H₁ homology proxy tracks 1-cycles in the causal graph. Under AQEI
 
 $$\dim H_1(P') = \dim H_1(P) \quad \text{for } \|\delta\| < \epsilon$$
 
-This is the discrete analogue of the bridge conjecture (proven formally in `aqei-bridge`).
+This is a discrete analogue of the bridge conjecture, which is still open. The formal status is tracked in `aqei-bridge`.
 
 ### FFT perturbation testing
 
-The `cmd_perturb_fft` subcommand applies low-pass FFT perturbations to edge weights, testing whether H₁ is invariant. The empirical results (100% invariance) support the conjecture and guide Lean proof strategies.
+The `cmd_perturb_fft` subcommand applies low-pass FFT perturbations to edge weights, testing whether H₁ is invariant. The sampled results (no change in H₁ over the trials run) are consistent with the conjecture. They do not prove it, and they are meant to guide the Lean proof work.
 
 ## Publication
 
