@@ -71,14 +71,15 @@ The Mathematica search in this repo outputs JSON candidates that feed into the L
 ```bash
 cd python
 
-# Generate discrete Minkowski poset
-python poset_homology_proxy.py compute-z1 --tmax 10 --xmax 10
+# List all subcommands and their options
+python poset_homology_proxy.py --help
 
-# Run H₁ stability sweep
-python poset_homology_proxy.py perturb-fft minkowski.json --trials 50 --epsilon 0.05
+# Minkowski-type perturbation scan (time and space cut-offs)
+python poset_homology_proxy.py scan-minkowski-perturb --tmax 10 --xmax 10
 
-# Scan parameter space
-python poset_homology_proxy.py scan-minkowski-perturb --tmax-range 5 10 15 --epsilon 0.1
+# H₁ stability under FFT-style perturbations of a graph file
+# (graph.json is a graph in the JSON format the script reads, e.g. from sweep-minkowski)
+python poset_homology_proxy.py perturb-fft graph.json --trials 50 --epsilon 0.05
 ```
 
 ### Run all tests
