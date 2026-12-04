@@ -114,7 +114,7 @@ end
 
 **Usage:**
 ```matlab
-cd /home/echo_/Code/asciimath/aqei-bridge/matlab
+cd <workspace>/aqei-bridge/matlab
 LorentzianFlow
 ```
 
@@ -233,7 +233,7 @@ public class AcousticHorizon {
         
         // Export results
         model.result("pg1").run();
-        model.save("/home/echo_/Code/asciimath/aqei-bridge/comsol/acoustic_horizon.mph");
+        model.save("<workspace>/aqei-bridge/comsol/acoustic_horizon.mph");
         
         System.out.println("Simulation complete. Check acoustic_horizon.mph for results.");
     }
@@ -242,7 +242,7 @@ public class AcousticHorizon {
 
 **Compilation & Execution:**
 ```bash
-cd /home/echo_/Code/asciimath/aqei-bridge/comsol
+cd <workspace>/aqei-bridge/comsol
 javac -cp /usr/local/comsol64/multiphysics/plugins/livelink/*:. AcousticHorizon.java
 java -cp /usr/local/comsol64/multiphysics/plugins/livelink/*:. AcousticHorizon
 ```
